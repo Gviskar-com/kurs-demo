@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./main-BwQHhNRS.js","./_plugin-vue_export-helper-kHgmzxkV.js","./transport-D3TOKiH4.js","./preload-helper-PPVm8Dsz.js","./main-CGRQgJv_.css"])))=>i.map(i=>d[i]);
+import"./modulepreload-polyfill-B5Qt9EMX.js";import{_ as t}from"./preload-helper-PPVm8Dsz.js";import{boot as a}from"./transport-D3TOKiH4.js";a();localStorage.setItem("kurs-demo-device-id","demo-terminal");location.hash||(location.hash="/map");await t(()=>import("./main-BwQHhNRS.js").then(o=>o.af),__vite__mapDeps([0,1,2,3,4]),import.meta.url);
