@@ -1,1 +1,0 @@
-import{_ as o,r as t,o as s,j as a,a as r,b as c}from"./main-FqKLqKiB.js";import"./transport-CR5H7-Mo.js";const n={},_={class:"auth-layout"};function p(u,d,i,l,m,f){const e=t("router-view");return s(),a("section",_,[r("div",null,[c(e)])])}const $=o(n,[["render",p],["__scopeId","data-v-44535800"]]);export{$ as default};

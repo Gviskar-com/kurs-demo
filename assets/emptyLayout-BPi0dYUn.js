@@ -1,0 +1,1 @@
+import{_ as e}from"./main-DyaJm7On.js";import{u as r,i as p,C as n}from"./failCrud-D-5PX1_E.js";import"./preload-helper-PPVm8Dsz.js";import"./transport-D27IydXr.js";import"./maps-XzJ-pRac.js";import"./settings-mCBorgL6.js";const s={};function a(o,c,i,m,_,u){const t=r("router-view");return p(),n(t,{key:o.$route.path})}const y=e(s,[["render",a]]);export{y as default};

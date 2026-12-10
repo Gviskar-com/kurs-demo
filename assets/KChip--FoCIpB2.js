@@ -1,0 +1,1 @@
+import{_ as e}from"./main-DyaJm7On.js";import{i as t,j as r,t as o,s}from"./failCrud-D-5PX1_E.js";const c={props:{label:{type:String,required:!0},color:{type:String,default:"gray"}}};function n(i,p,a,l,_,d){return t(),r("span",{class:s(["k-chip",`k-chip--${a.color}`])},o(a.label),3)}const u=e(c,[["render",n],["__scopeId","data-v-dca807a0"]]);export{u as K};
