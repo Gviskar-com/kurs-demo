@@ -1,1 +1,0 @@
-import{_ as o,r as t,o as s,j as a,a as r,b as c}from"./main-C0wq5i0k.js";import"./transport-B8SQpm7N.js";const n={},_={class:"auth-layout"};function p(u,d,i,l,m,f){const e=t("router-view");return s(),a("section",_,[r("div",null,[c(e)])])}const $=o(n,[["render",p],["__scopeId","data-v-44535800"]]);export{$ as default};

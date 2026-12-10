@@ -1,1 +1,0 @@
-import{_ as t,r,o as n,c as s}from"./main-C0wq5i0k.js";import"./transport-B8SQpm7N.js";const c={};function a(o,p,_,u,i,m){const e=r("router-view");return n(),s(e,{key:o.$route.path})}const d=t(c,[["render",a]]);export{d as default};

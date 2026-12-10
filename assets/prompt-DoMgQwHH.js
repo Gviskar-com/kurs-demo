@@ -1,0 +1,1 @@
+import{u as i}from"./main-Bal0ZYjH.js";function s(e){const{title:n,description:p="",label:l="",defaultValue:o="",placeholder:r="",inputType:c="text",acceptText:a="ОК"}=typeof e=="string"?{title:e}:e;return new Promise(t=>{i().open("Prompt",{title:n,description:p,label:l,defaultValue:o,placeholder:r,inputType:c,acceptText:a,onAccept:u=>t(u),onCancel:()=>t(null)})})}export{s as p};
