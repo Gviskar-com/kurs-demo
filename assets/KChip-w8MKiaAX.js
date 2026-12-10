@@ -1,0 +1,1 @@
+import{_ as e,o as t,j as r,t as s,s as o}from"./main-C0wq5i0k.js";const c={props:{label:{type:String,required:!0},color:{type:String,default:"gray"}}};function n(l,p,a,i,_,d){return t(),r("span",{class:o(["k-chip",`k-chip--${a.color}`])},s(a.label),3)}const u=e(c,[["render",n],["__scopeId","data-v-dca807a0"]]);export{u as K};
